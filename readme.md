@@ -1,4 +1,4 @@
-# Microsoft Lab Exercises
+# Get started with Microsoft Quantum
 <!-- Change the title above as appropriate -->
 
 <!-- Review the notes in the index.md file to set up the repo for GitHub Pages -->

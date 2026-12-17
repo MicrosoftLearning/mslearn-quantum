@@ -1,5 +1,5 @@
 ---
-title: Exercise Instructions
+title: Get started with Microsoft Quantum
 permalink: index.html
 layout: home
 ---
